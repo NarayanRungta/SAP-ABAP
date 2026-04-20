@@ -116,3 +116,7 @@ Modify calculation logic in the respective fetch methods to match your specific 
 ## License
 
 This project is for educational and demonstration purposes. The original ABAP code structure and business logic have been preserved for learning SAP R2R processes.
+
+## Project Report
+
+Detailed project documentation is available in `PROJECT_REPORT.md`.

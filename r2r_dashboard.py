@@ -607,8 +607,8 @@ class R2RDashboard:
         total_credit = sum(item['dmbtr_cr'] for item in self.trial_balance)
         alerts = sum(1 for item in self.trial_balance if item['alert'])
 
-        print(".2f")
-        print(".2f")
+        print(f"Total Debit: {self.currency} {total_debit:,.2f}")
+        print(f"Total Credit: {self.currency} {total_credit:,.2f}")
         print(f"Accounts with alerts: {alerts}")
 
         # AR/AP Aging Summary
@@ -619,8 +619,8 @@ class R2RDashboard:
         ar_overdue = sum(1 for item in self.ar_aging if item['days_due'] > 30)
         ap_overdue = sum(1 for item in self.ap_aging if item['days_due'] > 30)
 
-        print(".2f")
-        print(".2f")
+        print(f"Total AR: {self.currency} {ar_total:,.2f}")
+        print(f"Total AP: {self.currency} {ap_total:,.2f}")
         print(f"AR items overdue: {ar_overdue}")
         print(f"AP items overdue: {ap_overdue}")
 
@@ -629,7 +629,13 @@ class R2RDashboard:
         print("-" * 40)
         for item in self.reconciliation:
             status_icon = "✅" if item['status'] == 'BALANCED' else "❌" if item['status'] == 'OPEN' else "⏳"
-            print(".2f")
+            print(
+                f"{status_icon} {item['recon_type']}: "
+                f"GL={self.currency} {item['gl_bal']:,.2f}, "
+                f"External={self.currency} {item['ext_bal']:,.2f}, "
+                f"Diff={self.currency} {item['diff']:,.2f}, "
+                f"Status={item['status']}"
+            )
 
         # Period Close Checklist
         print("\nPERIOD CLOSE CHECKLIST:")
