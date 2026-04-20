@@ -20,7 +20,7 @@ This is a Python implementation of the SAP ABAP R2R (Record-to-Report) financial
 
 2. **Run the Console Version**:
    ```bash
-   python r2r_dashboard.py
+   python dashboard.py
    ```
 
 3. **Run the Web Interface** (Recommended):
@@ -33,10 +33,10 @@ This is a Python implementation of the SAP ABAP R2R (Record-to-Report) financial
 
 ```
 ABBP_project/
-├── r2r_dashboard.py      # Main dashboard logic (console version)
+├── dashboard.py          # Main dashboard logic (console version)
 ├── web_app.py           # Flask web interface
 ├── requirements.txt     # Python dependencies
-├── r2r_dashboard_data.json  # Generated data export
+├── dashboard_data.json   # Generated data export
 └── src/                 # Original ABAP files (for reference)
     ├── programs/
     ├── includes/
@@ -75,7 +75,7 @@ Simply run the script - it will generate mock data and display a summary dashboa
 
 ## Data Export
 
-Both versions automatically export all dashboard data to `r2r_dashboard_data.json` for further analysis or integration with other systems.
+Both versions automatically export all dashboard data to `dashboard_data.json` for further analysis or integration with other systems.
 
 ## Customization
 

@@ -649,7 +649,7 @@ class R2RDashboard:
         for item in pending[:3]:  # Show first 3 pending
             print(f"• Step {item['step_no']}: {item['task']}")
 
-    def export_to_json(self, filename: str = "r2r_dashboard_data.json"):
+    def export_to_json(self, filename: str = "dashboard_data.json"):
         """Export all dashboard data to JSON file"""
         data = {
             'metadata': {
@@ -711,7 +711,7 @@ def main():
 
     print("\n" + "="*60)
     print("Dashboard execution complete!")
-    print("Check 'r2r_dashboard_data.json' for detailed data export.")
+    print("Check 'dashboard_data.json' for detailed data export.")
 
 if __name__ == "__main__":
     main()

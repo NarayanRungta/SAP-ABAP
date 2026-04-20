@@ -42,9 +42,9 @@ Out of scope:
 - `src/includes/` - Include programs for dashboard logic
 - `src/function_groups/ZFIR_UTILS/` - utility function modules
 - `src/structures/`, `src/table_types/`, `src/data_elements/` - DDIC metadata
-- `r2r_dashboard.py` - local core business logic
+- `dashboard.py` - local core business logic
 - `web_app.py` - web interface
-- `r2r_dashboard_data.json` - generated output snapshot
+- `dashboard_data.json` - generated output snapshot
 
 ## 7. Functional Modules
 
@@ -84,7 +84,7 @@ Out of scope:
 
 ## 9. Enhancements Implemented
 During this update, the following change was applied to improve output quality:
-- Fixed console summary formatting in `r2r_dashboard.py` so totals and reconciliation lines now print complete, readable currency values instead of placeholder text.
+- Fixed console summary formatting in `dashboard.py` so totals and reconciliation lines now print complete, readable currency values instead of placeholder text.
 
 ## 10. Execution Flow
 1. Validate input parameters

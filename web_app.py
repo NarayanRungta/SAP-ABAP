@@ -8,7 +8,7 @@ from flask import Flask, render_template_string, request, jsonify
 import json
 import os
 from datetime import datetime
-from r2r_dashboard import R2RDashboard
+from dashboard import R2RDashboard
 
 app = Flask(__name__)
 
